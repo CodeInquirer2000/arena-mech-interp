@@ -1,6 +1,4 @@
-[README.md](https://github.com/user-attachments/files/35645800/README.md)
-# arena-mech-interp# ARENA 3.0 — Deep Learning Fundamentals & Mechanistic Interpretability
-
+# ARENA 3.0 — Deep Learning Fundamentals & Mechanistic Interpretability
 My work through [ARENA 3.0](https://github.com/callummcdougall/ARENA_3.0), an intensive curriculum in ML engineering and transformer interpretability. Exercise prompts and test suites come from ARENA; the implementations in these notebooks are my own.
 
 **Stack:** Python, PyTorch, einops, jaxtyping · run on Google Colab (GPU)
